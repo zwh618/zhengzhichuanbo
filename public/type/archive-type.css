@@ -1,0 +1,50 @@
+/* Africa map stipple on dark pages, boundary ink on paper. */
+:root { --map-text: #8c9887; --map-text-on-paper: #5e695d; }
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./cormorantgaramond-normal-400.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./playfairdisplay-normal-500.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./playfairdisplay-italic-500.ttf) format('truetype');
+}
+/* Variable Noto Sans SC, subset to the archive's text. SIL OFL 1.1. */
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("./noto-sans-sc-archive.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --archive-display: 'Playfair Display', Georgia, serif;
+  --archive-font: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --caption-weight: 250;
+  --subtitle-weight: 200;
+  --body-weight: 300;
+  --chapter-weight: 650;
+  --particle-weight: 900;
+  font-synthesis: none;
+}
+
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("./noto-sans-sc-map.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+4F60, U+5417, U+58E4, U+63D2, U+7B54;
+}

@@ -1,0 +1,105 @@
+#land-history { grid-area: 4 / 1; }
+
+#geography-sequence.has-archive > .cinema-stage { grid-row-end: 5; }
+.has-archive #hero-map { opacity: min(var(--history-map,1),var(--field-atlas,1)); }
+#geography-sequence #land-history {
+  position: relative;
+  z-index: 4;
+  background: transparent;
+  padding-top: clamp(100px,13vw,190px);
+  pointer-events: none;
+}
+.has-archive #land-history > * { pointer-events: auto; }
+.has-archive #land-history .section-rail { top: 72px; }
+#land-history .timeline { position: relative; }
+.has-archive #land-history .timeline::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -15px;
+  width: 1px;
+  background: #82735b;
+  transform: scaleY(var(--archive-rule,0));
+  transform-origin: top;
+}
+#land-history { --column-start: 49%; color: #e9e6dc; background: #020302; }
+#land-history .section-rail { left: var(--column-start); color: #bdb9a9; }
+#land-history .section-rail span:first-child { color: var(--map-text); }
+#land-history .section-rail i { background: #777667; }
+/* Position both blocks on the same page grid as the section marker. */
+#land-history .land-grid, #land-history .land-footnote { width: auto; margin-left: calc(49vw - var(--pad)); }
+#land-history .land-grid { display: block; text-shadow: 0 1px 5px #000; }
+#land-history h3 { font-family: var(--archive-font); color: #f3efe5; letter-spacing: .01em; }
+#land-reading { display: block; height: 0; scroll-margin-top: calc(var(--nav-height) + clamp(100px,13vw,190px) - 54px); }
+#land-history .land-heading h2 { font-size: clamp(34px,4vw,72px); margin-bottom: 16px; }
+#land-history .land-heading p, #land-history .timeline p { color:#fff; font: var(--body-weight) clamp(14px,1.1vw,18px)/1.85 var(--archive-font); max-width: 42em; }
+#land-history h3 { font-weight: var(--subtitle-weight); margin: 30px 0 12px; font-size: clamp(19px,1.55vw,27px); }
+#land-history .timeline, #land-history .timeline li, #land-history .land-footnote { border-color: #626259; }
+#land-history .timeline li { grid-template-columns: clamp(84px,7.5vw,134px) 1fr; gap: 12px; padding: 11px 0; }
+#land-history .timeline li > span { padding-top: .3em; font: var(--caption-weight) 12px/1.7 var(--hero-mono),sans-serif; color: var(--map-text); }
+#land-history .land-footnote { display: flex; justify-content:flex-end; align-items:baseline; gap:12px; margin-top:26px; color:#c4beb0; }
+#land-history .archive-terminal { margin:0; color:var(--map-text); font:var(--caption-weight) 18px var(--hero-mono); }
+@media (max-width:700px) {
+  #land-history .section-rail { left: var(--pad); }
+  #land-history .land-grid, #land-history .land-footnote { margin-left:0; }
+  #geography-sequence #land-history { padding-top:100px; }
+  .has-archive #land-history .section-rail { top:55px; }
+}
+
+/* The timeline and orbit share the section reveal's containing block. */
+#land-history .land-grid {
+  display:grid; grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);
+  gap:clamp(28px,4vw,76px); align-items:start;
+  max-width:none; margin:0;
+}
+#land-history .land-reading-copy {min-width:0;}
+#land-history .history-orbit {
+  position:sticky;top:calc(var(--nav-height) + 3svh);
+  align-self:start;min-width:0;margin:0;
+}
+.orbit-stage {position:relative;height:clamp(340px,58svh,640px);isolation:isolate;}
+.orbit-first {position:absolute;left:30%;top:50%;transform:translateY(-50%);width:68%;height:auto;}
+.circular-history,.circular-history canvas {position:absolute;inset:0;width:100%;height:100%;}
+.circular-history {overflow:hidden;touch-action:pan-y;user-select:none;}
+.circular-history canvas {z-index:0;pointer-events:none;visibility:hidden;}
+.circular-history[data-webgl] canvas {visibility:visible;}
+.circular-history button {position:absolute;top:0;left:0;padding:0;border:0;background:transparent;cursor:pointer;transform-origin:center;}
+.circular-history button img {display:block;width:100%;height:100%;object-fit:contain;}
+.circular-history[data-webgl] button img {opacity:0;}
+.circular-history button:focus-visible,.orbit-pages button:focus-visible,
+.history-period:focus-visible {outline:1px solid #c3ac82;outline-offset:3px;}
+.orbit-caption {margin:clamp(9px,1.5svh,19px) 2% 0 15%;max-width:40em;}
+.orbit-meta {display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.orbit-year,.orbit-pages {font:var(--caption-weight) clamp(12px,1vw,16px)/1.5 var(--archive-font);font-variant-numeric:tabular-nums;}
+.orbit-year {color:#cfba91;letter-spacing:.055em;}
+.orbit-caption p {margin:.32em 0 0;min-height:3.3em;font:var(--body-weight) clamp(13px,1vw,16px)/1.65 var(--archive-font);color:#fff;}
+.orbit-pages {display:flex;gap:6px;}
+.orbit-pages[hidden] {display:none;}
+.orbit-pages button {min-width:30px;min-height:29px;padding:0 4px;border:0;border-bottom:1px solid transparent;background:transparent;color:#adada2;cursor:pointer;}
+.orbit-pages button[aria-pressed=true] {border-color:currentColor;color:#e5dcc8;}
+#land-history .timeline li {display:block;padding:0;}
+#land-history .history-period {
+  display:grid;align-items:baseline;width:100%;grid-template-columns:clamp(86px,7.5vw,134px) 1fr;gap:12px;
+  min-height:clamp(90px,13.3svh,148px);align-content:center;
+  border:0;background:transparent;padding:16px 0;color:inherit;cursor:pointer;text-align:left;
+}
+.period-year {color:var(--map-text);font:var(--caption-weight) clamp(12px,.94vw,16px)/1.7 var(--archive-font);font-variant-numeric:tabular-nums;transition:color .22s;}
+.history-period[aria-pressed=true] .period-year {color:#dbc397;}
+.period-copy {color:#fff;font:var(--body-weight) clamp(14px,1.1vw,18px)/1.85 var(--archive-font);}
+@media(max-width:700px) {
+  #land-history .land-grid {grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);gap:12px 14px;grid-template-areas:"heading heading" "sub sub" "orbit timeline";}
+  #land-reading {scroll-margin-top:calc(var(--nav-height) + 65px);}
+  #land-history .land-reading-copy {display:contents;}
+  #land-history .land-heading {grid-area:heading;}
+  #land-history .land-reading-copy h3 {grid-area:sub;margin-block:14px 4px;}
+  #land-history .timeline {grid-area:timeline;}
+  #land-history .history-orbit {grid-area:orbit;top:calc(var(--nav-height) + 12svh);}
+  .orbit-stage {height:clamp(184px,33svh,285px);}
+  .orbit-caption {margin:6px 0 0;}
+  .orbit-caption p {font-size:12px;line-height:1.65;}
+  .orbit-year,.orbit-pages {font-size:11px;}
+  .orbit-pages {gap:0;}
+  .orbit-pages button {min-width:22px;min-height:26px;}
+  #land-history .history-period {grid-template-columns:1fr;gap:3px;padding:14px 0;}
+  .has-archive #land-history .timeline::before {left:-7px;}
+}
+@media(prefers-reduced-motion:reduce) {.period-year{transition:none;}}

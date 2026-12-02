@@ -1,0 +1,12 @@
+#hero-map {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  contain: layout paint;
+}
+#hero-map canvas, #hero-map svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

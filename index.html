@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="An interactive archive on political communication and the 2002 Zimbabwe presidential election.">
+  <title>Rambai Makashinga — An Interactive Political Archive</title>
+  <link rel="preload" href="./public/type/cormorantgaramond-normal-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./public/type/noto-sans-sc-archive.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./public/type/archive-type.css">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./hero.css">
+  <link rel="stylesheet" href="./public/hero/hero-map.css">
+  <link rel="stylesheet" href="./public/hero/map-context.css">
+  <link rel="stylesheet" href="./public/history/paper.css">
+  <link rel="stylesheet" href="./public/leaders/duel.css">
+  <link rel="stylesheet" href="./public/archive/flex.css">
+  <link rel="stylesheet" href="./public/archive/archive.css">
+  <link rel="stylesheet" href="./public/field/photo-run.css">
+  <link rel="stylesheet" href="./public/closing/closing.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="mastnav">
+    <a class="mastnav-home" href="#opening" aria-label="Zimbabwe 2002, back to opening">Zimbabwe / 2002</a>
+    <span class="mastnav-center">Land / Power</span>
+    <nav aria-label="章节导航"><a href="#place">背景</a><a href="#archive">档案</a><a href="./archive-detail.html#poster/poster-reading">分析</a></nav>
+  </header>
+  <main>
+    <section id="geography-sequence" aria-labelledby="hero-title">
+      <div id="opening" class="cinema" aria-hidden="true">
+        <span id="place" class="map-anchor"></span>
+      </div>
+      <div class="cinema-stage">
+        <div id="context-lightfall" data-active="false" aria-hidden="true"></div>
+        <div id="hero-art" role="img" aria-label="Printed Zimbabwean flag and an interactive portrait of Robert Mugabe. Scroll to see their grains gather into a map of Africa."></div>
+        <canvas id="hero-transfer" aria-hidden="true"></canvas>
+        <p class="photo-credit">Mugabe · Concept artwork</p>
+        <div class="hero-registration" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div id="hero-map" role="img" aria-label="Africa, zooming in to Zimbabwe and its neighbours"></div>
+        <div class="hero-mast">
+          <h1 id="hero-title"><span>ZIMBABWE, 2002</span></h1>
+          <div class="hero-register">
+            <div class="register-country" aria-hidden="true"><svg viewBox="0 0 108 84"><path id="zw-outline" d="M10 30 23 27 35 19 41 9 53 7 58 4 67 8 77 9 83 13 94 16 92 30 94 39 88 49 91 55 81 67 73 75 62 72 50 73 43 70 36 67 33 60 24 54 22 45 16 40Z"/><path class="register-cross" d="M47 40h16m-8-8v16"/></svg></div>
+            <div class="register-election" lang="zh-CN">政治传播课程</div>
+            <div class="register-scan" aria-hidden="true"></div>
+            <div class="register-topic" lang="zh-CN">政治广告案例分析</div>
+            <a class="register-enter" href="#place">Explore <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="geo-copy" lang="zh-CN" inert aria-hidden="true">
+          <p class="geo-series">《保持坚定》／我们的土地就是我们的繁荣</p>
+          <h2>你能说出两个与津巴布韦接壤的国家吗？</h2>
+          <button id="reveal-neighbours" type="button" aria-pressed="false" aria-controls="hero-map map-note">查看邻国 <span aria-hidden="true">+</span></button>
+          <p id="map-note" class="geo-answer" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="country-story" id="country-introduction">
+      <section class="geo-context" lang="zh-CN" aria-labelledby="country-name">
+        <div><p class="eyebrow">南部非洲</p><h2 id="country-name" lang="en">Zimbabwe</h2></div>
+        <div>
+          <p>津巴布韦位于非洲南部，是一个内陆国家，1980 年独立。到了 2002 年总统大选，殖民时期留下的土地归属问题、土地改革与政党竞争交织在一起。</p>
+          <dl><div><dt>独立日期</dt><dd>1980 年 4 月 18 日</dd></div><div><dt>大选日期</dt><dd>2002 年 3 月 9—11 日</dd></div><div><dt>首都</dt><dd>哈拉雷</dd></div></dl>
+        </div>
+      </section>
+      <section id="country-photos" class="photo-run" aria-label="津巴布韦历史影像" lang="zh-CN">
+        <div class="photo-view">
+          <figure data-bounds="293 124 671 618" data-matte="./public/field/independence-matte.png" style="--aspect:1.085761;--image-width:152.60805%;--image-x:-43.66617%;--image-y:-20.06472%;--matte:url('./public/field/independence-matte.png')"><div class="silhouette"><img src="./public/field/independence.webp" alt="举起双手、挥舞照片的人群" width="1024" height="746" loading="lazy" decoding="async"></div><figcaption>庆祝独立</figcaption></figure>
+          <figure data-bounds="508 179 1007 556" data-matte="./public/field/banners-matte.png" style="--aspect:1.811151;--image-width:173.78352%;--image-x:-50.44687%;--image-y:-32.19424%;--matte:url('./public/field/banners-matte.png')"><div class="silhouette"><img src="./public/field/banners.webp" alt="人们在街上高举写有土地口号的竞选横幅" width="1750" height="788" loading="lazy" decoding="async"></div><figcaption>竞选横幅</figcaption></figure>
+          <figure data-bounds="3 23 403 525" data-matte="./public/field/dance-matte.png" style="--aspect:0.767619;--image-width:198.51117%;--image-x:-0.74442%;--image-y:-4.38095%;--matte:url('./public/field/dance-matte.png')"><div class="silhouette"><img src="./public/field/dance.webp" alt="身穿印有穆加贝肖像服装的舞者" width="800" height="550" loading="lazy" decoding="async"></div><figcaption>集会上的舞蹈 · 路透社</figcaption></figure>
+          <figure data-bounds="754 95 991 1040" data-matte="./public/field/land-matte.png" style="--aspect:0.952885;--image-width:176.58930%;--image-x:-76.08476%;--image-y:-9.13462%;--matte:url('./public/field/land-matte.png')"><div class="silhouette"><img src="./public/field/land.webp" alt="田野中手持工具的人群" width="1750" height="1141" loading="lazy" decoding="async"></div><figcaption>土地占领现场</figcaption></figure>
+          <figure data-bounds="239 83 875 748" data-matte="./public/field/rally-matte.png" style="--aspect:1.169786;--image-width:147.20000%;--image-x:-27.31429%;--image-y:-11.09626%;--matte:url('./public/field/rally-matte.png')"><div class="silhouette"><img src="./public/field/rally.webp" alt="集会队伍举着印有穆加贝头像的旗帜" width="1288" height="860" loading="lazy" decoding="async"></div><figcaption>战争老兵与执政党支持者集会</figcaption></figure>
+          <figure data-bounds="771 163 826 1044" data-matte="./public/field/mugabe-matte.png" style="--aspect:0.791188;--image-width:208.11138%;--image-x:-93.34140%;--image-y:-15.61303%;--matte:url('./public/field/mugabe-matte.png')"><div class="silhouette"><img src="./public/field/mugabe.webp" alt="穆加贝戴着眼镜站在栏杆旁" width="1719" height="1220" loading="lazy" decoding="async"></div><figcaption>1980 年的罗伯特·穆加贝</figcaption></figure>
+          <figure data-bounds="7 116 1738 1091" data-matte="./public/field/slogans-matte.png" style="--aspect:1.593034;--image-width:100.69045%;--image-x:-0.40276%;--image-y:-10.63245%;--matte:url('./public/field/slogans-matte.png')"><div class="silhouette"><img src="./public/field/slogans.webp" alt="人们举起双手，衣服上印有“土地属于人民”的口号" width="1750" height="1212" loading="lazy" decoding="async"></div><figcaption>穿在身上的土地口号</figcaption></figure>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+      </section>
+      </div>
+    <section id="land-history" data-scroll-fade="exit" class="land-section section-pad" lang="zh-CN" aria-labelledby="land-question">
+      <div class="section-rail"><span>02</span><i></i><span>历史背景</span></div>
+      <span id="land-reading" aria-hidden="true"></span>
+      <div class="land-grid">
+        <figure class="history-orbit" aria-label="五个历史阶段的影像" id="history-orbit">
+          <div class="orbit-stage"><img class="orbit-first" src="./public/history/images/lancaster.webp" alt="兰卡斯特宫协定签署现场" loading="lazy"></div>
+          <figcaption class="orbit-caption"><div class="orbit-meta"><span class="orbit-year">1979—1990</span><div class="orbit-pages" role="group" aria-label="本阶段影像"></div></div><p aria-live="polite" aria-atomic="true">兰卡斯特宫协定签署现场。</p></figcaption>
+        </figure>
+        <div class="land-reading-copy">
+        <div class="land-heading">
+          <h2 id="land-question" class="chapter-title"><span>土地为何成为</span><span>选举核心？</span></h2>
+          <p>殖民时期，少数白人农场主占有大片沃土，多数黑人被限制在拥挤、贫瘠的地区。1965 年史密斯政府单方面宣布独立，土地格局依旧。1980 年津巴布韦独立时，这一差距仍在。</p>
+        </div>
+        <h3>土地改革为何提速？</h3>
+        <ol class="timeline">
+          <li><button class="history-period" type="button" aria-controls="history-orbit"><span class="period-year">1979—1990</span><span class="period-copy">《兰卡斯特宫协定》限制强制征地，土地主要通过自愿买卖重新分配。</span></button></li>
+          <li><button class="history-period" type="button" aria-controls="history-orbit"><span class="period-year">1980 年代</span><span class="period-copy">政府安置部分农户，规模未达预期。</span></button></li>
+          <li><button class="history-period" type="button" aria-controls="history-orbit"><span class="period-year">1990 年代</span><span class="period-copy">征地权扩大，但资金、执行能力和政治意愿不足，改革放缓。</span></button></li>
+          <li><button class="history-period" type="button" aria-controls="history-orbit"><span class="period-year">1997—1999</span><span class="period-copy">英国资助争议、退伍军人补偿和外债压力接踵而至。</span></button></li>
+          <li><button class="history-period" type="button" aria-controls="history-orbit"><span class="period-year">2000—2002</span><span class="period-copy">修宪公投失败，白人经营的农场陆续被占。政府启动快速土地改革。</span></button></li>
+        </ol>
+        </div>
+      </div>
+      <div class="land-footnote"><span>总统大选</span><time class="archive-terminal" datetime="2002">2002</time></div>
+    </section>
+
+      <section id="leaders" data-scroll-fade class="duel" lang="zh-CN" aria-labelledby="duel-heading">
+        <div class="duel-emblems" aria-hidden="true">
+          <img class="emblem-zanu" src="./public/leaders/zanu-pf-emblem.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async">
+          <img class="emblem-mdc" src="./public/leaders/mdc-emblem.jpg" alt="" width="1080" height="1080" loading="lazy" decoding="async">
+        </div>
+        <div class="duel-portrait duel-left" data-side="-1">
+          <img src="./public/leaders/mugabe-print.webp" data-photo="./public/leaders/mugabe.webp" alt="罗伯特·穆加贝的档案肖像" decoding="async">
+          <canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="duel-portrait duel-right" data-side="1">
+          <img src="./public/leaders/tsvangirai-print.webp" data-photo="./public/leaders/tsvangirai.webp" alt="摩根·茨万吉拉伊的档案肖像" decoding="async">
+          <canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="duel-copy">
+          <header>
+            <h2 id="duel-heading" class="chapter-title">大选</h2>
+          </header>
+          <div class="duel-profiles">
+            <article>
+              <p class="duel-role">ZANU-PF ／ 现任总统</p>
+              <h3>罗伯特·穆加贝</h3>
+              <p class="duel-party">津巴布韦非洲民族联盟—爱国阵线</p>
+              <p>执政党出身于民族解放运动，依靠农村选民、战争老兵与国家机构。</p>
+              <p class="duel-position">他把土地改革视为民族解放尚未完成的一步，强调土地与主权。</p>
+            </article>
+            <article>
+              <p class="duel-role">MDC ／ 反对党候选人</p>
+              <h3>摩根·茨万吉拉伊</h3>
+              <p class="duel-party">民主变革运动</p>
+              <p>该党起源于工会和城市反对力量，获工人、公民组织及部分白人农场主支持。</p>
+              <p class="duel-position">他把危机归因于失序、腐败和经济管理失败，主张恢复法治与经济信心。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="archive" data-scroll-fade class="political-gallery" lang="zh-CN" aria-labelledby="archive-headline">
+        <header class="gallery-head">
+          <h2 id="archive-headline" class="chapter-title">政治广告分析</h2>
+        </header>
+        <div class="gallery-stage"><div id="gallery-flat" role="region" aria-label="横向图片画廊"></div><div id="gallery-flex"></div></div>
+        <div class="gallery-caption" aria-live="polite" aria-atomic="true"><h3 id="gallery-title"></h3></div>
+      </section>
+      <section class="results-section section-pad" id="results" lang="zh-CN">
+        <div class="results-report" data-scroll-fade>
+          <div class="results-heading"><h2 class="chapter-title">结果</h2></div>
+          <div class="results-grid">
+            <div class="results-numbers">
+              <div class="vote-result"><span>罗伯特·穆加贝 ／ ZANU-PF</span><strong>56.2<small>%</small></strong><b>1,685,212 票</b><div class="vote-bar"><i style="--w:56.2%"></i></div></div>
+              <div class="vote-result"><span>摩根·茨万吉拉伊 ／ MDC</span><strong>42.0<small>%</small></strong><b>1,258,401 票</b><div class="vote-bar"><i style="--w:42%"></i></div></div>
+              <div class="observer-note"><span>选举观察 ／ 两种判断</span><p>英联邦观察团认为，当时的选举条件未能充分保障选民自由表达意愿。南非观察团则认可选举结果的合法性。</p></div>
+            </div>
+            <figure class="result-newspaper"><img src="./public/assets/election-press-coverage.jpg" alt="英国《卫报》报道穆加贝赢得 2002 年总统大选的网页剪报"><figcaption>《卫报》剪报 ／〈穆加贝赢得大选〉</figcaption></figure>
+          </div>
+        </div>
+        <div class="legacy-strip" data-scroll-fade>
+          <div class="legacy-copy"><p class="eyebrow">竞选之后</p><h3 class="chapter-title">经济</h3><p>土地改革改变了农业生产，也牵动出口、投资和公共财政。此后，津巴布韦陷入经济危机，货币大幅贬值。这些变化有多重成因。</p><p class="small-note">按时间先后回看这些事件，有助于理解它们的关联。单凭一则竞选广告，无法解释后来的经济危机。</p></div>
+          <figure><img src="./public/assets/hyperinflation-banknote.jpg" alt="一张大面额津巴布韦元纸币"><figcaption>历史货币 ／ 大面额津巴布韦元纸币</figcaption></figure>
+        </div>
+        <div class="conclusion-copy" data-scroll-fade><p>殖民时期留下的土地分配不公真实存在。竞选广告却把“土地该怎样重新分配”变成了两道非此即彼的选择题：“解放还是殖民？”“爱国者还是卖国者？”穆加贝后来卸任了，这套用忠诚来衡量政治立场的语言却延续下来。</p></div>
+      </section>
+
+      <footer data-scroll-fade="enter" class="closing" id="archive-end" lang="zh-CN">
+        <div class="closing-quote" lang="en">
+          <h2>“Our land is<br>our prosperity.”</h2>
+          <p>— Rambai Makashinga</p>
+        </div>
+        <div class="closing-art" tabindex="0" role="region" aria-label="《同桌》人物长卷，可左右滚动浏览">
+          <div class="closing-panorama" id="tableau" role="img" aria-label="插画《同桌》。十二人围坐长桌，右后方一人远望。">
+            <img class="distant" src="./public/closing/distant.webp" alt="" loading="lazy">
+            <img class="table-left" src="./public/closing/table-left.webp" alt="" loading="lazy">
+            <img class="table-centre" src="./public/closing/table-centre.webp" alt="" loading="lazy">
+            <img class="table-right" src="./public/closing/table-right.webp" alt="" loading="lazy">
+            <canvas aria-hidden="true"></canvas>
+          </div>
+        </div>
+        <div class="closing-bottom">
+          <span>2002 年津巴布韦总统大选</span>
+          <a class="production-credit" href="./public/closing/credits.txt" title="查看《同桌》插画署名">509更衣室出品</a>
+          <div class="closing-actions">
+            <button class="tableau-toggle" type="button" aria-controls="tableau" aria-label="暂停插画动画" title="暂停插画动画" hidden><span aria-hidden="true">Ⅱ</span></button>
+            <a href="#opening">返回开头 ↑</a>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="./public/vendor/gsap.min.js"></script>
+  <script src="./public/vendor/ScrollTrigger.min.js"></script>
+  <script src="./public/hero/hero-map.js"></script>
+  <script src="./public/hero/engine.js"></script>
+  <script src="./public/hero/ink-transfer.js"></script>
+  <script src="./app.js"></script>
+  <script src="./public/hero/map-context.js"></script>
+  <script src="./public/history/paper.js"></script>
+  <script src="./public/leaders/portraits.js"></script>
+  <script defer src="./public/hero/lightfall.js"></script>
+  <script src="./public/archive/archiveData.js"></script>
+  <script src="./public/archive/gallery-loader.js"></script>
+  <script src="./public/history/gallery-data.js"></script>
+  <script src="./public/history/gallery.js"></script>
+  <script src="./public/field/photo-run.js"></script>
+  <script src="./public/archive/gallery.js"></script>
+  <script type="module" src="./public/closing/closing.js"></script>
+</body>
+</html>
