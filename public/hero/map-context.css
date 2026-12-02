@@ -100,3 +100,14 @@
   #geography-sequence .geo-copy, .geo-context .eyebrow,
   .geo-context h2, .geo-context > div + div { transform: none; }
 }
+
+.country-choice-link {
+  display: inline-block;
+  margin-top: .45rem;
+  padding-block: .5rem;
+  color: #fff;
+  font: var(--body-weight) 15px/1.6 var(--archive-font);
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+.country-choice-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }

@@ -48,3 +48,12 @@
   font-display: swap;
   unicode-range: U+4F60, U+5417, U+58E4, U+63D2, U+7B54;
 }
+
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("./noto-sans-sc-reading.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+4E61, U+4ECB, U+4FA7, U+5168, U+5176, U+518C, U+51E0, U+5212, U+529E, U+534E, U+53C8, U+53D6, U+53D9, U+53E4, U+53F3, U+575B, U+57C3, U+59C6, U+5B66, U+5C4A, U+5C55, U+5E0C, U+5E26, U+5E94, U+5FF5, U+6069, U+624D, U+62FE, U+635F, U+63CF, U+64A4, U+671B, U+672F, U+677F, U+6BC1, U+6C42, U+6D41, U+6D89, U+6E05, U+6E21, U+732E, U+7403, U+7ECD, U+7ED5, U+7ED8, U+7F16, U+8BB2, U+8BBA, U+8BC6, U+8F6C, U+8F83, U+8F91, U+8FF0, U+95FB, U+9605, U+9662, U+9879, U+9965, U+997F, U+9ED8;
+}
