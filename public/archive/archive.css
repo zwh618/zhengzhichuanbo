@@ -37,6 +37,15 @@
 .archive-reader :focus-visible,.political-gallery :focus-visible {outline:2px solid var(--gold);outline-offset:3px}
 .reader-bar {font-weight:var(--caption-weight);display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;background:#090908f5;border-bottom:1px solid var(--edge);padding:14px max(5vw,20px);font-size:14px}
 .reader-bar span,.reader-foot a {color:var(--map-text)}
+.mv-sound {display:flex;align-items:center;gap:.65rem}
+.reader-bar .mv-sound span {color:#fff;font-size:13px;white-space:nowrap}
+.mv-sound audio {display:block;width:clamp(200px,24vw,300px);height:32px}
+@media(max-width:640px) {
+  body[data-material="mv"] .reader-bar {flex-wrap:wrap;gap:6px 12px;padding-block:8px}
+  .mv-sound {order:1;width:100%}
+  .mv-sound audio {flex:1;min-width:0}
+  body[data-material="mv"] .reader-block {scroll-margin-top:98px}
+}
 .reader-main {width:min(1300px,90vw);margin:auto;padding:clamp(44px,7vh,95px) 0 80px;animation:reader-enter .35s ease-out}
 .reader-head h1 {margin:22px 0 35px;font:var(--chapter-weight) clamp(29px,4.7vw,82px)/1.18 var(--archive-font);text-wrap:balance}
 .reader-main h2 {font:600 clamp(22px,2.35vw,40px)/1.35 var(--archive-font);margin:0 0 13px}

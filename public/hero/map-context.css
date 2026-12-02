@@ -56,6 +56,7 @@
   mask-composite: intersect;
 }
 .country-story > .geo-context {
+  color: #fff;
   scroll-margin-top: 10svh;
   position: relative;
   z-index: 2;
@@ -80,8 +81,15 @@
   mask-image: linear-gradient(to right, transparent 17%, rgba(0,0,0,.14) 36%, black 49%, black 94%, transparent);
 }
 .geo-context > div { pointer-events: auto; min-width: 0; }
+.geo-context .eyebrow, .geo-context dt { color: inherit; }
 .geo-context .eyebrow { opacity: var(--region-alpha, 1); transform: translateY(var(--region-lift, 0)); }
-.geo-context h2 { opacity: var(--country-alpha, 1); transform: translateY(var(--country-lift, 0)); }
+.geo-context h2, .geo-context .country-land-map { opacity: var(--country-alpha, 1); transform: translateY(var(--country-lift, 0)); }
+.country-land-map {
+  display: block;
+  width: min(100%, 284px);
+  height: auto;
+  margin-top: clamp(16px, 2vw, 30px);
+}
 .geo-context > div + div { opacity: var(--copy-alpha, 1); transform: translateY(var(--copy-lift, 0)); }
 @media (max-width: 700px) {
   #hero-map > canvas, #hero-map > svg { transform-origin: 52% 29%; }
@@ -98,7 +106,7 @@
 @media (prefers-reduced-motion: reduce) {
   #hero-map > canvas, #hero-map > svg,
   #geography-sequence .geo-copy, .geo-context .eyebrow,
-  .geo-context h2, .geo-context > div + div { transform: none; }
+  .geo-context h2, .geo-context .country-land-map, .geo-context > div + div { transform: none; }
 }
 
 .country-choice-link {

@@ -10,8 +10,27 @@
     if(history.state?.fromGallery && !e.metaKey && !e.ctrlKey && !e.shiftKey){e.preventDefault();history.back();}
   }));
   const template = name => document.getElementById(name+'-template').content.cloneNode(true);
+  const readerBar = document.querySelector('.reader-bar');
+  let soundtrack = null;
+  function mountSoundtrack() {
+    readerBar.insertBefore(template('mv-sound'), readerBar.lastElementChild);
+    soundtrack = readerBar.querySelector('audio');
+    soundtrack.volume = 0.3;
+    soundtrack.addEventListener('play', () => content.querySelector('video')?.pause());
+    if (!document.hidden) {
+      // Browsers that require a gesture leave the visible player ready to use.
+      soundtrack.play().catch(() => {});
+    }
+  }
   let disposeStudy = () => {};
   function release() {
+    if (soundtrack) {
+      soundtrack.pause();
+      soundtrack.removeAttribute('src');
+      soundtrack.load();
+      soundtrack.closest('.mv-sound').remove();
+      soundtrack = null;
+    }
     disposeStudy(); disposeStudy=()=>{};
     content.querySelectorAll('video').forEach(v=>{v.pause();v.removeAttribute('src');v.load();});
     content.querySelectorAll('iframe').forEach(frame=>frame.remove());
@@ -30,9 +49,11 @@
     }
     let video=null, embed=null, playButton=null;
     function load(time) {
+      soundtrack?.pause();
       if(m.videoSrc) {
         if(!video) {
           video=document.createElement('video');video.controls=true;video.playsInline=true;video.preload='metadata';video.poster=photo.src;
+          video.addEventListener('play',()=>soundtrack?.pause());
           video.addEventListener('playing',()=>{state.hidden=true});
           video.addEventListener('error',()=>{state.hidden=false;state.textContent='视频加载失败，请检查文件路径或重新打开来源。';
             if(!m.sourceUrl){const a=document.createElement('a');a.href=m.videoSrc;a.textContent=' 查看视频文件 ↗';state.append(a);}
@@ -85,6 +106,7 @@
     document.getElementById('reader-number').textContent='档案 '+m.number+' ／ 政治传播档案';
     document.getElementById('reader-english').textContent=m.english;
     content.replaceChildren(template(id));
+    if (id === 'mv') mountSoundtrack();
     content.querySelectorAll('img[data-file]').forEach(img=>{img.src=folder+img.dataset.file;img.loading='lazy';});
     if(m.mediaType==='video')player(m);else poster(m,target);
     const destination=(id!=='poster' || target==='poster-reading') && target && document.getElementById(target);
@@ -97,6 +119,9 @@
     if(e.target instanceof HTMLImageElement && !e.target.src.endsWith('/missing.svg'))e.target.src='./public/archive/missing.svg';
   },true);
   window.addEventListener('hashchange',render);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) soundtrack?.pause();
+  });
   window.addEventListener('pagehide',release);
   window.addEventListener('pageshow',e=>{if(e.persisted)render();});
   render();
